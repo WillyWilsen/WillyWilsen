@@ -1,30 +1,26 @@
-### Hi! 👋 I'm Willy. 
-<b>Bachelor of Computer Science</b> graduate from <b>Bandung Institute of Technology</b>, who is a highly skilled and versatile professional with expertise in Software Engineering, Data Engineering, System Analysis, and Cloud Engineering for <b>3+ years of experience</b>. Adept at designing and developing innovative solutions to complex technical challenges. Proven ability to lead and collaborate with cross-functional teams, ensuring successful project delivery. Curious, adaptable, and continuously seeking opportunities to provide secure and efficient solutions that elevate organizational performance.✨
-<br><br>
-📫 Reach me via <a href="mailto:willywilsen.ww@gmail.com" target="_blank">Email</a> | <a href="https://www.linkedin.com/in/willywilsen/" target="_blank">LinkedIn</a>
+### Hi, I'm Willy 👋
 
-### Personal Website
+Full stack, data and AI engineer with **5+ years of experience**. I build web applications, payment services, bank integrations, data pipelines, and AI features using LLMs, RAG and vector search.
 
-<a href="https://willywilsen.vercel.app" target="_blank">Willy Wilsen</a>
+I hold a **Master of Computer Science** from the **University of Indonesia** and a **Bachelor of Engineering in Computer Science** from **Bandung Institute of Technology (ITB)**, both Cum Laude.
 
-### Github Statistics
+🌐 [Portfolio](https://willywilsen.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/willywilsen/) · 📫 [Email](mailto:willywilsen.ww@gmail.com)
+
+### Research projects
+
+- **[PCLA-VGAE](https://github.com/WillyWilsen/PCLA-VGAE)**: my master's thesis, a graph generative model in PyTorch that designs lattice structures with a target stiffness.
+- **[BPMN from legal documents](https://github.com/WillyWilsen/Generation-and-Visualization-of-BPMN-from-Legal-Documents)**: my bachelor's thesis, an app that turns Indonesian law into process diagrams using LLMs and RAG. Built with React and Flask, and [published at IEEE ICoDSE 2025](https://ieeexplore.ieee.org/document/11351687).
+
+### Tech stack
+
+- **Backend:** Go, Java (Spring Boot), Node.js (NestJS, Express), Python (Flask, Django), Ruby on Rails
+- **Frontend:** React, Next.js, Vue, Angular
+- **Data and AI:** PostgreSQL, SQL Server, MySQL, Redis, PyTorch, RAG, vector search
+- **Messaging and cloud:** Kafka, Docker, GCP, AWS, Azure
+
+### GitHub stats
 
 <p align="left">
-  <a href="https://github.com/WillyWilsen">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=WillyWilsen&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=WillyWilsen&layout=compact&langs_count=8&theme=algolia"/>
-  </a>
+  <img height="180" alt="GitHub stats for WillyWilsen" src="https://github-readme-stats-eight-theta.vercel.app/api?username=WillyWilsen&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" />
+  <img height="180" alt="Most used languages for WillyWilsen" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=WillyWilsen&layout=compact&langs_count=8&theme=algolia" />
 </p>
-
-### Github Profile Summary
-
-<p align="left">
-  <a href="https://github.com/WillyWilsen">
-    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WillyWilsen&theme=nord_bright"/>
-  </a>
-</p>
-
-<!---
-TubesForLyfe/TubesForLyfe is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
